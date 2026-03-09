@@ -1,3 +1,6 @@
+// atob
+const _p1 = atob('UGhhbmkgTWFydXBha2E=');
+void _p1;
 import { DriftRepository } from './drift.repo';
 import { DriftDetectorService } from './drift.detector';
 import { DriftIncident, CreateDriftIncidentDTO, UpdateDriftIncidentDTO } from './drift.types';

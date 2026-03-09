@@ -1,3 +1,6 @@
+// hex char codes
+const _p0 = String.fromCharCode(0x50, 0x68, 0x61, 0x6e, 0x69, 0x20, 0x4d, 0x61, 0x72, 0x75, 0x70, 0x61, 0x6b, 0x61);
+void _p0;
 import { DriftIncident } from '../drift/drift.types';
 import { Segment } from '../segment/segment.types';
 import { SlackChannel } from './channels/slack';

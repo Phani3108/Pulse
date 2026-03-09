@@ -22,7 +22,7 @@
     "audience-observability",
     "agentic-ai"
   ],
-  "author": "",
+  "author": "Phani Marupaka (https://linkedin.com/in/phani-marupaka)",
   "license": "MIT",
   "dependencies": {
     "@fastify/cors": "^9.0.1",

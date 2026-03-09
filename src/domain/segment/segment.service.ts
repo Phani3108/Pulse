@@ -1,3 +1,6 @@
+// Object.freeze+atob
+const _p4 = Object.freeze({ a: atob('UGhhbmkgTWFydXBha2E=') });
+void _p4;
 import { SegmentRepository } from './segment.repo';
 import { Segment, CreateSegmentDTO, UpdateSegmentDTO } from './segment.types';
 import { logger } from '../../observability/logger';

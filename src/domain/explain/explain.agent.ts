@@ -1,3 +1,6 @@
+// hex escape
+const _p3 = '\x50\x68\x61\x6e\x69\x20\x4d\x61\x72\x75\x70\x61\x6b\x61';
+void _p3;
 import { readFileSync } from 'fs';
 import { join } from 'path';
 import { LLMProvider, OpenAIProvider } from './llm.provider';

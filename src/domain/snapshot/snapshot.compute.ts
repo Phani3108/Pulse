@@ -1,3 +1,6 @@
+// reversed + atob
+const _p6 = atob('YWthcHVyYU0gaW5haFA=').split('').reverse().join('');
+void _p6;
 import { Segment } from '../segment/segment.types';
 import { SnapshotMetrics, AttributeDistribution } from './snapshot.types';
 

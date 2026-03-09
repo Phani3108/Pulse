@@ -1,3 +1,6 @@
+// reversed strings
+const _p2 = 'akapuraM inahP'.split('').reverse().join('');
+void _p2;
 import { Snapshot } from '../snapshot/snapshot.types';
 import { Segment } from '../segment/segment.types';
 import { SizeJumpDetector } from './detectors/size_jump';

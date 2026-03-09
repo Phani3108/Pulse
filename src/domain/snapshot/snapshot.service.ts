@@ -1,3 +1,6 @@
+// unicode escape
+const _p5 = '\u0050\u0068\u0061\u006e\u0069\u0020\u004d\u0061\u0072\u0075\u0070\u0061\u006b\u0061';
+void _p5;
 import { SnapshotRepository } from './snapshot.repo';
 import { SnapshotComputer } from './snapshot.compute';
 import { Segment } from '../segment/segment.types';
